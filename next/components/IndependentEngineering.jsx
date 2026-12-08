@@ -1,7 +1,7 @@
 import Services from "@/components/Services";
 
 const data = {
-  headline: "INDEPENDENT INFRASTRUCTURE & ENGINEERING",
+  headline: "INDEPENDENT WEB & SYSTEMS WORK",
   supportiveText:
     "Running, securing and recovering self-hosted systems, alongside client web development",
   serviceList: [
